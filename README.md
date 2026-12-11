@@ -18,7 +18,7 @@ A IA é liberada desde a primeira semana. O critério de todo o curso: **funcion
 | Semana | Desafio | Situação |
 |---|---|---|
 | 1 | [Desafio 01 — Do pedido ao modelo](desafio-01/) | aberto |
-| 2 | Do problema ao produto | em breve |
+| 2 | [Desafio 02 — Da dor à primeira fatia](desafio-02/) | aberto |
 | 3 | Como um sistema funciona | em breve |
 | 4 | Desenvolvendo com agentes | em breve |
 | 5 | Organizando o software | em breve |
@@ -37,6 +37,10 @@ Antes de começar um desafio novo, atualize o seu fork (botão **Sync fork** no 
 ## Dúvidas
 
 Abra uma [issue](../../issues/new/choose). As dúvidas ficam visíveis para a turma toda, então a pista que um recebe ajuda os outros. O tutor dá pistas, não respostas.
+
+## Feedback da aula
+
+Depois de cada aula, de preferência no mesmo dia, abra uma [issue](../../issues/new/choose) com o modelo **Feedback da aula**: o que foi bom, o que pode melhorar. Crítica é bem-vinda: é um piloto.
 
 ## Aulas
 
