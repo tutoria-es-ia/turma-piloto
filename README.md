@@ -38,6 +38,10 @@ Antes de começar um desafio novo, atualize o seu fork (botão **Sync fork** no 
 
 Abra uma [issue](../../issues/new/choose). As dúvidas ficam visíveis para a turma toda, então a pista que um recebe ajuda os outros. O tutor dá pistas, não respostas.
 
+## Feedback da aula
+
+Depois de cada aula, de preferência no mesmo dia, abra uma [issue](../../issues/new/choose) com o modelo **Feedback da aula**: o que foi bom, o que pode melhorar. Crítica é bem-vinda: é um piloto.
+
 ## Aulas
 
 As apresentações das aulas ficam no repositório [engenharia-software-ia](https://github.com/tutoria-es-ia/engenharia-software-ia).
