@@ -18,7 +18,7 @@ A IA é liberada desde a primeira semana. O critério de todo o curso: **funcion
 | Semana | Desafio | Situação |
 |---|---|---|
 | 1 | [Desafio 01 — Do pedido ao modelo](desafio-01/) | aberto |
-| 2 | Do problema ao produto | em breve |
+| 2 | [Desafio 02 — Da dor à primeira fatia](desafio-02/) | aberto |
 | 3 | Como um sistema funciona | em breve |
 | 4 | Desenvolvendo com agentes | em breve |
 | 5 | Organizando o software | em breve |
